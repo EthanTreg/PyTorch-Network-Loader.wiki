@@ -8,12 +8,14 @@ Networks are loaded from `.json` files, constructed, then a network object is re
 
 ### Using Within Projects
 
-- Add `netloader @ git+https://github.com/EthanTreg/PyTorch-Network-Loader@LATEST-VERSION` to
+- Add `netloader @ git+https://github.com/EthanTreg/PyTorch-Network-Loader@LATEST-VERSION`<sup>1</sup> to
   `requirements.txt`
 - Install using `pip install -r requirements.txt`
 - Example of [InceptionV4](https://arxiv.org/abs/1602.07261) can be downloaded under
   `./network_configs/inceptionv4.json` along with the composite layers in
   `./network_configs/composite_layers/`
+
+<sup>1</sup><sub>To use normalizing flows, `netloader` must be pip installed with the optional argument `flows`: `pip install netloader[flows] @ git+https://github.com/EthanTreg/PyTorch-Network-Loader@LATEST-VERSION`</sub>  
 
 ### Locally Running NetLoader
 
