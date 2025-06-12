@@ -6,6 +6,10 @@ needed.
 Networks are loaded from `.json` files, constructed, then a network object is returned that has all the training
 functionality built into it.
 
+See the [Jupyter Notebook](./notebooks/training_examples.ipynb) for an example on how to use this package.  
+For an application of this package (v3.2.4), see
+[Fast Spectra Predictor Network](https://github.com/EthanTreg/Spectrum-Machine-Learning).
+
 ## Requirements
 
 ### Using Within Projects
@@ -29,4 +33,4 @@ functionality built into it.
   [^1]: Only required for use with NVIDIA GPU, v11.8 is also supported, but requirements.txt will try to install the
   v12.1 version
 
-<sub>Documentation for netloader-v3.4.0</sub>
+<sub>Documentation for netloader-v3.6.1</sub>
